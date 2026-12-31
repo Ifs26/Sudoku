@@ -1,8 +1,4 @@
-package com.Anto.sudoku.data.model
-
-import kotlin.text.get
-import kotlin.times
-import com.Anto.sudoku.data.model.Cell
+package com.anto.sudoku.data.model
 
 data class Board(
     val cells: List<Cell> = List(81) { index ->

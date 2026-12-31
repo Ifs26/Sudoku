@@ -1,4 +1,4 @@
-package com.Anto.sudoku.data.model
+package com.anto.sudoku.data.model
 
 data class Cell(
     val row: Int,

@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.Anto.sudoku"
+    namespace = "com.anto.sudoku"
     compileSdk {
         version = release(37)
     }
