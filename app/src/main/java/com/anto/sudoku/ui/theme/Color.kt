@@ -1,4 +1,4 @@
-package com.Anto.sudoku.ui.theme
+package com.anto.sudoku.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

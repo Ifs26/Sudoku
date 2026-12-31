@@ -1,4 +1,4 @@
-package com.Anto.sudoku
+package com.anto.sudoku
 
 import org.junit.Test
 
