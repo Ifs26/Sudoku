@@ -1,4 +1,4 @@
-package com.Anto.sudoku.ui.theme
+package com.anto.sudoku.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

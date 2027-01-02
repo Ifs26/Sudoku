@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">Sudoku</string>
+    <string name="home_greeting_morning">Buen día, %1$s</string>
+    <string name="home_greeting_afternoon">Buenas tardes, %1$s</string>
+    <string name="home_greeting_night">Buenas noches, %1$s</string>
 </resources>
